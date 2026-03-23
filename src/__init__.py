@@ -1,0 +1,1 @@
+# Sistema de Ventas - Versión Gráfica\n__version__ = \"1.0.0\"

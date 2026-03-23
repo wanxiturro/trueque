@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "cliente_id": 1,
+    "fecha": "2025-10-28 10:32:07",
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "HARINA PAN",
+        "precio": 1.3,
+        "cantidad": 1
+      },
+      {
+        "id": 2,
+        "nombre": "ACEITE VEGETAL",
+        "precio": 1.6,
+        "cantidad": 1
+      },
+      {
+        "id": 3,
+        "nombre": "ARROZ PREMIUM",
+        "precio": 1.1,
+        "cantidad": 1
+      }
+    ],
+    "total_usd": 4.0,
+    "total_bs": 872.68,
+    "tasa_cambio": 218.17
+  },
+  {
+    "id": 2,
+    "cliente_id": 1,
+    "fecha": "2025-10-28 10:33:04",
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "HARINA PAN",
+        "precio": 1.3,
+        "cantidad": 1
+      },
+      {
+        "id": 2,
+        "nombre": "ACEITE VEGETAL",
+        "precio": 1.6,
+        "cantidad": 1
+      },
+      {
+        "id": 3,
+        "nombre": "ARROZ PREMIUM",
+        "precio": 1.1,
+        "cantidad": 1
+      }
+    ],
+    "total_usd": 4.0,
+    "total_bs": 872.68,
+    "tasa_cambio": 218.17
+  },
+  {
+    "id": 3,
+    "cliente_id": 1,
+    "fecha": "2025-10-28 10:56:08",
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "HARINA PAN",
+        "precio": 1.3,
+        "cantidad": 1
+      },
+      {
+        "id": 2,
+        "nombre": "ACEITE VEGETAL",
+        "precio": 1.6,
+        "cantidad": 1
+      },
+      {
+        "id": 3,
+        "nombre": "ARROZ PREMIUM",
+        "precio": 1.1,
+        "cantidad": 2
+      }
+    ],
+    "total_usd": 5.1000000000000005,
+    "total_bs": 1112.6670000000001,
+    "tasa_cambio": 218.17
+  },
+  {
+    "id": 4,
+    "cliente_id": 1,
+    "fecha": "2025-10-30 10:26:22",
+    "productos": [
+      {
+        "id": 2,
+        "nombre": "Alcohol Sanol 120ml",
+        "precio": 2.0,
+        "cantidad": 3
+      }
+    ],
+    "total_usd": 6.0,
+    "total_bs": 1330.4628,
+    "tasa_cambio": 221.7438,
+    "metodo_pago": "efectivo"
+  },
+  {
+    "id": 5,
+    "cliente_id": 1,
+    "fecha": "2025-10-30 10:31:01",
+    "productos": [
+      {
+        "id": 2,
+        "nombre": "Alcohol Sanol 120ml",
+        "precio": 2.0,
+        "cantidad": 3
+      },
+      {
+        "id": 1,
+        "nombre": "Toner Venspeed",
+        "precio": 20.0,
+        "cantidad": 1
+      }
+    ],
+    "total_usd": 26.0,
+    "total_bs": 5765.3387999999995,
+    "tasa_cambio": 221.7438,
+    "metodo_pago": "transferencia"
+  },
+  {
+    "id": 6,
+    "cliente_id": 1,
+    "fecha": "2026-03-23 12:46:20",
+    "productos": [
+      {
+        "id": 1,
+        "nombre": "Toner Venspeed",
+        "precio": 20.0,
+        "cantidad": 1
+      },
+      {
+        "id": 2,
+        "nombre": "Alcohol Sanol 120ml",
+        "precio": 2.0,
+        "cantidad": 1
+      }
+    ],
+    "total_usd": 22.0,
+    "total_bs": 792.0,
+    "tasa_cambio": 36.0,
+    "metodo_pago": "efectivo"
+  }
+]

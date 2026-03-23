@@ -88,3 +88,16 @@ pip install -r requirements.txt
 # Ejecutar la aplicación
 python main.py
 ```
+
+## 🤝 Contribuir
+
+¡Las contribuciones son bienvenidas! Lee [CONTRIBUTING.md](CONTRIBUTING.md) para empezar.
+
+## 📄 Licencia
+
+<div align="center">
+
+MIT © 2024 — Desarrollado con ❤️ para emprendedores venezolanos
+y del mundo.
+
+</div>

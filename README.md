@@ -97,7 +97,7 @@ python main.py
 
 <div align="center">
 
-MIT © 2024 — Desarrollado con ❤️ para emprendedores venezolanos
+MIT © 2026 — Desarrollado con ❤️ para emprendedores venezolanos
 y del mundo.
 
 </div>
